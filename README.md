@@ -55,7 +55,7 @@ style="width:100%; border-radius:12px;" />
 </div>
 
 <!-- ④ ABOUT ME + AI GIF -->
-## 💫 About Me:
+<h2 align="center">## 💫 About Me:</h2>
 
 🍁 I enjoy exploring new technologies and building projects that improve my problem-solving and development skills.
 
@@ -125,7 +125,7 @@ I enjoy building projects that combine creativity with practical utility — esp
 ---
 
 <!-- ⑥ GITHUB STATS -->
-<h2 align="Left">📊 GitHub Stats</h2>
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
