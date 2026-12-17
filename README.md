@@ -55,7 +55,7 @@ style="width:100%; border-radius:12px;" />
 </div>
 
 <!-- ④ ABOUT ME + AI GIF -->
-<h2 align="center">## 💫 About Me:</h2>
+<h2 align="center">💫 About Me:</h2>
 
 🍁 I enjoy exploring new technologies and building projects that improve my problem-solving and development skills.
 
