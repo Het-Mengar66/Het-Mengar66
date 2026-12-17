@@ -157,11 +157,17 @@ I enjoy building projects that combine creativity with practical utility — esp
 ---
 
 <!-- ⑧ ACTIVITY GRAPH -->
+
 <h2 align="center">🚀 Development Journey</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Het-Mengar66&theme=react-dark&bg_color=0d1117&color=00aaff&line=0066cc&point=ffffff&area=true&area_color=003366&hide_border=true" width="95%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Het-Mengar66&theme=react-dark&bg_color=0d1117&color=00aaff&line=0066cc&point=ffffff&area=true&area_color=003366&hide_border=true"
+    width="95%"
+    alt="GitHub Activity Graph"
+  />
 </div>
+
 
 
 <!-- ⑨ 3D ISOMETRIC CONTRIBUTION GRAPH -->
